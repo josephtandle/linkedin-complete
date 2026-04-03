@@ -1,0 +1,11 @@
+name: linkedin-complete
+display_name: "LinkedIn Complete"
+description: "Complete LinkedIn MCP server. Post content, manage company pages, search jobs, send messages, and track analytics — all from your AI assistant."
+tagline: "Stop manually managing your LinkedIn presence."
+version: 1
+runtime: typescript
+env:
+  - name: LINKEDIN_ACCESS_TOKEN
+    description: LinkedIn OAuth 2.0 access token
+    required: true
+tags: [linkedin, social-media, professional-network, recruiting, b2b, content, analytics]
